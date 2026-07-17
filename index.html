@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rohasian Nazaretha Turnip | Student &amp; CEO</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Inter:wght@400;700&amp;family=JetBrains+Mono:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#41e4c0",
+                    "tertiary-container": "#0d1830",
+                    "background": "#011230",
+                    "on-secondary-fixed-variant": "#005142",
+                    "outline-variant": "#44474d",
+                    "surface-tint": "#b9c7e4",
+                    "outline": "#8f9097",
+                    "surface-dim": "#011230",
+                    "secondary-fixed": "#5ffbd6",
+                    "on-primary-fixed-variant": "#39475f",
+                    "on-secondary-fixed": "#002019",
+                    "tertiary-fixed-dim": "#bcc6e5",
+                    "inverse-primary": "#515f78",
+                    "secondary-container": "#00c7a5",
+                    "on-tertiary-fixed": "#101b33",
+                    "primary-fixed": "#d6e3ff",
+                    "on-secondary": "#00382d",
+                    "error-container": "#93000a",
+                    "tertiary": "#bcc6e5",
+                    "surface-bright": "#293958",
+                    "on-primary": "#233148",
+                    "surface-container-highest": "#253453",
+                    "surface": "#011230",
+                    "on-error-container": "#ffdad6",
+                    "on-surface": "#d8e2ff",
+                    "tertiary-fixed": "#d9e2ff",
+                    "on-tertiary": "#263049",
+                    "surface-container": "#0e1f3d",
+                    "surface-container-lowest": "#000d27",
+                    "primary": "#b9c7e4",
+                    "surface-container-low": "#091b39",
+                    "error": "#ffb4ab",
+                    "surface-container-high": "#192a48",
+                    "primary-container": "#0a192f",
+                    "on-primary-fixed": "#0d1c32",
+                    "on-background": "#d8e2ff",
+                    "on-error": "#690005",
+                    "secondary-fixed-dim": "#38debb",
+                    "on-tertiary-fixed-variant": "#3c4660",
+                    "primary-fixed-dim": "#b9c7e4",
+                    "on-secondary-container": "#004d3f",
+                    "on-tertiary-container": "#77819e",
+                    "inverse-on-surface": "#20304f",
+                    "on-primary-container": "#74829d",
+                    "inverse-surface": "#d8e2ff",
+                    "on-surface-variant": "#c5c6cd",
+                    "surface-variant": "#253453"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-mobile": "20px",
+                    "unit": "8px",
+                    "section-gap": "120px",
+                    "margin-desktop": "60px",
+                    "container-max": "1200px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Montserrat"],
+                    "label-caps": ["Inter"],
+                    "body-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "code-sm": ["JetBrains Mono"],
+                    "display": ["Montserrat"],
+                    "headline-lg": ["Montserrat"],
+                    "display-mobile": ["Montserrat"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "code-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "display-mobile": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #011230; color: #d8e2ff; scroll-behavior: smooth; }
+        .glass-nav { backdrop-filter: blur(10px); }
+        .terminal-header { background: #112240; }
+        .terminal-dot { width: 12px; height: 12px; border-radius: 50%; }
+        .glow-hover:hover { box-shadow: 0 10px 30px -15px rgba(65, 228, 192, 0.3); }
+        .code-journey-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 24px; }
+        @media (max-width: 1024px) { .code-journey-grid { grid-template-columns: 1fr; } }
+        
+        /* Interactive Slider Styles */
+        .slide-container { scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
+        .slide-item { scroll-snap-align: start; }
+        .custom-scrollbar::-webkit-scrollbar { height: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #41e4c0; border-radius: 2px; }
+    </style>
+</head>
+<body class="font-body-md text-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-white/10 h-20">
+<div class="flex justify-between items-center max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop h-full">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">Rohasian Nazaretha Turnip</span>
+<!-- Desktop Links -->
+<div class="hidden md:flex gap-gutter items-center">
+<a class="font-label-caps text-label-caps text-secondary border-b-2 border-secondary pb-1" href="#">Home</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors" href="#">About</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors" href="#">CEO Insights</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors" href="#">Code Journey</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors" href="#">Contact</a>
+</div>
+<!-- Mobile Toggle Placeholder -->
+<button class="md:hidden text-secondary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-20">
+
+<div class="relative z-10 max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop w-full">
+<div class="max-w-2xl">
+<div class="inline-block border border-secondary px-4 py-1 mb-unit uppercase tracking-widest text-[10px] text-secondary">
+                    Portfolio v1.0
+                </div>
+<h1 class="font-display text-display md:text-display mb-unit text-on-surface">
+                    Rohasian Nazaretha Turnip
+                </h1>
+<p class="font-headline-lg text-headline-lg text-secondary mb-gutter opacity-90">
+                    High School Student &amp; CEO
+                </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12 max-w-lg">
+                    Bridging the gap between executive leadership and technical execution. Building scalable solutions while navigating the complexities of modern development.
+                </p>
+<div class="flex flex-wrap gap-gutter">
+<button class="px-8 py-4 border border-secondary text-secondary hover:bg-secondary/10 transition-all duration-300 font-label-caps text-label-caps active:scale-95 glow-hover">
+                        View My Journey
+                    </button>
+<button class="px-8 py-4 text-on-surface-variant hover:text-secondary transition-colors font-label-caps text-label-caps flex items-center gap-2">
+                        Read Insights <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- CEO Stats / Quick Info Bento -->
+<section class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop mb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-surface-container-high p-8 border border-white/5 glow-hover transition-all group">
+<span class="material-symbols-outlined text-secondary mb-4" style="font-variation-settings: 'FILL' 1;">terminal</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Dev Mindset</h3>
+<p class="text-on-surface-variant">Architecting code with clean patterns and rigorous testing protocols.</p>
+</div>
+<div class="bg-surface-container-high p-8 border border-white/5 glow-hover transition-all group">
+<span class="material-symbols-outlined text-secondary mb-4" style="font-variation-settings: 'FILL' 1;">leaderboard</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">CEO Vision</h3>
+<p class="text-on-surface-variant">Leading initiatives that combine market strategy with technical feasibility.</p>
+</div>
+<div class="bg-surface-container-high p-8 border border-white/5 glow-hover transition-all group">
+<span class="material-symbols-outlined text-secondary mb-4" style="font-variation-settings: 'FILL' 1;">school</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Student Focus</h3>
+<p class="text-on-surface-variant">Continuously learning and adapting in a rapidly evolving tech landscape.</p>
+</div>
+</div>
+</section>
+<!-- Code Journey Section -->
+<section class="py-section-gap bg-surface-container-lowest" id="code-journey">
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="mb-16">
+<div class="flex items-center gap-4 mb-2">
+<div class="h-[1px] w-12 bg-secondary"></div>
+<span class="font-label-caps text-label-caps text-secondary uppercase">Evolution</span>
+</div>
+<h2 class="font-display text-display-mobile md:text-display text-on-surface">Code Journey</h2>
+</div>
+<div class="code-journey-grid">
+<!-- Terminal Component -->
+<div class="bg-background border border-white/10 rounded-lg overflow-hidden flex flex-col h-[500px] shadow-2xl">
+<div class="terminal-header px-4 py-3 flex items-center justify-between border-b border-white/5">
+<div class="flex gap-2">
+<div class="terminal-dot bg-[#ff5f56]"></div>
+<div class="terminal-dot bg-[#ffbd2e]"></div>
+<div class="terminal-dot bg-[#27c93f]"></div>
+</div>
+<span class="font-code-sm text-code-sm text-on-surface-variant/50">journey.py</span>
+<div class="w-12"></div>
+</div>
+<div class="p-6 font-code-sm text-code-sm text-on-surface-variant overflow-y-auto custom-scrollbar flex-1 bg-[#050c1b]">
+<div class="space-y-1" id="terminal-content">
+<p class="text-secondary"># Initializing milestone sequences...</p>
+<p class="text-on-surface">&gt; python3 get_milestones.py --user="rohasian"</p>
+<div class="mt-4" id="slide-data-display">
+<!-- Dynamic content based on slider -->
+<p class="text-on-surface-variant opacity-60">// Select a milestone to view source</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Visual Slider -->
+<div class="flex flex-col gap-unit h-[500px]">
+<div class="slide-container flex overflow-x-auto gap-gutter snap-x snap-mandatory h-full pb-4 custom-scrollbar">
+<!-- Slide 1 -->
+<div class="slide-item snap-start min-w-[85%] md:min-w-full h-full bg-surface-container-high border border-white/5 p-8 flex flex-col justify-end group cursor-pointer relative overflow-hidden" onclick="updateTerminal(1)">
+<div class="absolute top-0 right-0 p-4">
+<span class="font-label-caps text-label-caps text-secondary opacity-30">01 / 04</span>
+</div>
+<span class="material-symbols-outlined text-secondary text-5xl mb-6 transform group-hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">terminal</span>
+<h4 class="font-headline-lg text-headline-lg text-on-surface mb-2">The Genesis</h4>
+<p class="text-on-surface-variant mb-6">Learning the fundamentals of logic and architecture through open-source contributions.</p>
+<div class="flex gap-2">
+<span class="text-[10px] px-2 py-1 border border-white/10 text-on-surface-variant">PYTHON</span>
+<span class="text-[10px] px-2 py-1 border border-white/10 text-on-surface-variant">GIT</span>
+</div>
+</div>
+<!-- Slide 2 -->
+<div class="slide-item snap-start min-w-[85%] md:min-w-full h-full bg-surface-container-high border border-white/5 p-8 flex flex-col justify-end group cursor-pointer relative overflow-hidden" onclick="updateTerminal(2)">
+<div class="absolute top-0 right-0 p-4">
+<span class="font-label-caps text-label-caps text-secondary opacity-30">02 / 04</span>
+</div>
+<span class="material-symbols-outlined text-secondary text-5xl mb-6 transform group-hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">layers</span>
+<h4 class="font-headline-lg text-headline-lg text-on-surface mb-2">Full Stack Pivot</h4>
+<p class="text-on-surface-variant mb-6">Transitioning to complex web ecosystems and distributed systems management.</p>
+<div class="flex gap-2">
+<span class="text-[10px] px-2 py-1 border border-white/10 text-on-surface-variant">TYPESCRIPT</span>
+<span class="text-[10px] px-2 py-1 border border-white/10 text-on-surface-variant">REACT</span>
+</div>
+</div>
+<!-- Slide 3 -->
+<div class="slide-item snap-start min-w-[85%] md:min-w-full h-full bg-surface-container-high border border-white/5 p-8 flex flex-col justify-end group cursor-pointer relative overflow-hidden" onclick="updateTerminal(3)">
+<div class="absolute top-0 right-0 p-4">
+<span class="font-label-caps text-label-caps text-secondary opacity-30">03 / 04</span>
+</div>
+<span class="material-symbols-outlined text-secondary text-5xl mb-6 transform group-hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">database</span>
+<h4 class="font-headline-lg text-headline-lg text-on-surface mb-2">The CEO Era</h4>
+<p class="text-on-surface-variant mb-6">Building the infrastructure for my current venture from the ground up.</p>
+<div class="flex gap-2">
+<span class="text-[10px] px-2 py-1 border border-white/10 text-on-surface-variant">AWS</span>
+<span class="text-[10px] px-2 py-1 border border-white/10 text-on-surface-variant">GO</span>
+</div>
+</div>
+<!-- Slide 4 -->
+<div class="slide-item snap-start min-w-[85%] md:min-w-full h-full bg-surface-container-high border border-white/5 p-8 flex flex-col justify-end group cursor-pointer relative overflow-hidden" onclick="updateTerminal(4)">
+<div class="absolute top-0 right-0 p-4">
+<span class="font-label-caps text-label-caps text-secondary opacity-30">04 / 04</span>
+</div>
+<span class="material-symbols-outlined text-secondary text-5xl mb-6 transform group-hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+<h4 class="font-headline-lg text-headline-lg text-on-surface mb-2">Scale &amp; Beyond</h4>
+<p class="text-on-surface-variant mb-6">Focusing on AI integration and global deployment strategies.</p>
+<div class="flex gap-2">
+<span class="text-[10px] px-2 py-1 border border-white/10 text-on-surface-variant">PYTORCH</span>
+<span class="text-[10px] px-2 py-1 border border-white/10 text-on-surface-variant">DOCKER</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Project Highlight (Asymmetric Layout) -->
+<section class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop mb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-7">
+<div class="aspect-video bg-surface-container-high relative overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A high-tech executive office featuring a sleek, minimalist wooden desk with multiple high-resolution monitors displaying complex lines of emerald cyan code. The room is dimly lit, with subtle teal ambient lighting casting soft shadows. Large floor-to-ceiling windows in the background reveal a dark, modern city skyline at night. The overall aesthetic is professional, sophisticated, and technologically advanced, blending leadership with high-end programming culture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtp_5ZSzdhShSmUoospeD-IkvyoM9SYRSXfoeV69NKIu9CWq8WfMdOwK9TrZGN70rStHi5zwYFZOgTeNlB5YSSnozsstrv2bsB00QMuwD_7MI_1elvMWwRsxK1ph5E8hYEH1qMXvDn69N_273uIUecqxrJdo4JvoWKMxjZn7QlDtn0yNBSdDuBT_SwZu8LCRyaDOUG9tneZP4zcT4OthcqrIBDuHdRsfYI4aWAk9vxzwoEcc8RuWSwVI57LZ2ubQwo110PqDfLGSo"/>
+<div class="absolute inset-0 bg-background/20 group-hover:bg-transparent transition-colors"></div>
+</div>
+</div>
+<div class="md:col-span-5 md:pl-12">
+<div class="flex items-center gap-4 mb-2">
+<div class="h-[1px] w-8 bg-secondary"></div>
+<span class="font-label-caps text-label-caps text-secondary uppercase">Latest Venture</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface mb-6">Navigating Complexity as a High School CEO</h3>
+<p class="text-on-surface-variant mb-gutter">
+                    Managing a growing team while maintaining academic excellence. My approach focuses on lean methodology and rapid technical iteration.
+                </p>
+<a class="inline-flex items-center gap-2 text-secondary font-label-caps text-label-caps group" href="#">
+                    EXPLORE THE VISION <span class="material-symbols-outlined transform group-hover:translate-x-2 transition-transform">trending_flat</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest w-full py-16 border-t border-white/5">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop gap-unit">
+<div class="flex flex-col gap-2 text-center md:text-left">
+<span class="font-headline-md text-headline-md text-primary">Rohasian Nazaretha Turnip</span>
+<span class="font-body-md text-body-md text-on-surface-variant opacity-60">© 2024 Rohasian Nazaretha Turnip. All rights reserved.</span>
+</div>
+<div class="flex gap-gutter mt-8 md:mt-0">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors opacity-80 hover:opacity-100 flex items-center gap-2" href="#">
+                    LinkedIn
+                </a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors opacity-80 hover:opacity-100 flex items-center gap-2" href="#">
+                    GitHub
+                </a>
+</div>
+</div>
+</footer>
+<script>
+        const terminalData = {
+            1: {
+                title: "milestone_01_genesis.json",
+                content: `[<br>&nbsp;&nbsp;{ "event": "First_Commit", "lang": "Python", "status": "Stable" },<br>&nbsp;&nbsp;{ "insight": "Code is leverage." }<br>]`
+            },
+            2: {
+                title: "milestone_02_fullstack.json",
+                content: `[<br>&nbsp;&nbsp;{ "event": "SaaS_Prototype", "stack": "T3 Stack", "deployment": "Vercel" },<br>&nbsp;&nbsp;{ "insight": "UI is the bridge." }<br>]`
+            },
+            3: {
+                title: "milestone_03_ceo.json",
+                content: `[<br>&nbsp;&nbsp;{ "event": "Company_Launch", "role": "CEO", "focus": "Strategy" },<br>&nbsp;&nbsp;{ "insight": "Teamwork scales." }<br>]`
+            },
+            4: {
+                title: "milestone_04_scale.json",
+                content: `[<br>&nbsp;&nbsp;{ "event": "Global_Infr", "tech": "AI Agents", "scale": "Enterprise" },<br>&nbsp;&nbsp;{ "insight": "The future is automated." }<br>]`
+            }
+        };
+
+        function updateTerminal(id) {
+            const display = document.getElementById('slide-data-display');
+            const data = terminalData[id];
+            
+            display.style.opacity = '0';
+            setTimeout(() => {
+                display.innerHTML = `
+                    <p class="text-secondary mt-4">>> cat ${data.title}</p>
+                    <div class="mt-2 pl-4 border-l border-white/10 text-on-surface-variant">
+                        ${data.content}
+                    </div>
+                    <p class="text-on-surface mt-4 animate-pulse">_</p>
+                `;
+                display.style.opacity = '1';
+            }, 150);
+        }
+
+        // Initialize with first milestone
+        window.onload = () => updateTerminal(1);
+    </script>
+</body></html>
